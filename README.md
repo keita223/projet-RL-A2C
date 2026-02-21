@@ -1,7 +1,7 @@
 # A2C Exploration on CartPole-v1
 
 **Authors:** Madhi Mohamed Yassine et Mamadi Keita
-**Course:** Reinforcement Learning - Université Dauphine Tunis
+
 
 ---
 
